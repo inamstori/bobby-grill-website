@@ -425,7 +425,7 @@ window.BOBBY_MENU=[
     "en": "Croques",
     "descDe": "Knusprige Baguettes mit verschiedenen Belägen.",
     "descEn": "Toasted baguette sandwiches with different fillings.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Baguette_sandwich.jpg/960px-Baguette_sandwich.jpg",
+    "image": "./assets/croques.webp",
     "items": [
       {
         "id": "80",
